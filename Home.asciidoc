@@ -1,8 +1,8 @@
 Welcome to the aozata wiki!
 
-https://www.aozata.com/[Aozata]<br>
+https://www.aozata.com/[Aozata]
 
-Here are some articles
+Articles
 . https://www.aozata.com/small-drones/[Small drones under 50$]<br>
 . https://www.aozata.com/selfie-drones/[Selfie drones under 60$]<br>
 
