@@ -1,11 +1,13 @@
 Welcome to the aozata wiki!
 
 
-. https://www.aozata.com/best-magento-search-extensions/[Best magento search extensions]
-. https://www.aozata.com/selfie-drones/[Selfie drones under 60$]
-. https://www.aozata.com/small-drones/[Small drones under 50$]
-. https://www.aozata.com/klevu-pricing/[Klevu pricing]
-. https://www.aozata.com/human-body-metrics/[Human body metrics]
+. https://www.aozata.com/blog/[Blog]
+. https://www.aozata.com/small-drones/[Small Drones]
+. https://www.aozata.com/selfie-drones/[Selfie Drones]
+. https://www.aozata.com/human-body-metrics/[Human Body Metrics]
+. https://www.aozata.com/best-magento-search-extensions/[Best Magento Search Extensions]
+. https://www.aozata.com/klevu-pricing/[Klevu Pricing]
+. https://www.aozata.com/google-site-search-alternatives/[Google Site Search Alternatives]
 
 
 
