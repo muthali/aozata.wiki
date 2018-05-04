@@ -8,6 +8,6 @@ Welcome to the aozata wiki!
 . https://www.aozata.com/best-magento-search-extensions/[Best Magento Search Extensions]
 . https://www.aozata.com/klevu-pricing/[Klevu Pricing]
 . https://www.aozata.com/google-site-search-alternatives/[Google Site Search Alternatives]
-
+. https://www.aozata.com/algolia-pricing/[Algolia Pricing]
 
 
