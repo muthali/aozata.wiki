@@ -11,5 +11,6 @@ Welcome to the aozata wiki!
 . https://www.aozata.com/unbxd-pricing/[Unbxd Pricing]
 . https://www.aozata.com/site-search-360-pricing/[Site Search 360 Pricing]
 . https://www.aozata.com/klevu-pricing/[Klevu Pricing]
+. https://www.aozata.com/envoyer-pricing/[Envoyer Pricing]
 
 
